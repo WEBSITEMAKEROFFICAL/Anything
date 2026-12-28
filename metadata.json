@@ -1,0 +1,6 @@
+{
+  "name": "HeyApp",
+  "description": "Hands-free bilingual (English & Arabic) custom voice app launcher with background wake-phrase listening, app picker, JSON backup, and dark emerald glass UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
